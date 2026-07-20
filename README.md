@@ -6,7 +6,7 @@ This repository accompanies the paper:
 
 > *Beyond Scalar Scores: Reinforcement Learning for Error-Aware Quality Estimation of Machine Translation*
 > Under review at *Natural Language Processing* (Cambridge University Press).
-> Preprint: [arXiv:XXXX.XXXXX]([https://arxiv.org/abs/XXXX.XXXXX](https://arxiv.org/abs/2602.08600))
+> Preprint: [arXiv:2602.08600]([https://arxiv.org/abs/XXXX.XXXXX](https://arxiv.org/abs/2602.08600))
 
 ## About
 
